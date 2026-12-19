@@ -3,14 +3,16 @@
 # Marmot docs for every key.
 schema_version: 1
 name: silverbullet
-display_name: Silverbullet
-description: Catalogs the web service at the address you set
-category: other
+display_name: SilverBullet
+description: Catalogs the pages of a SilverBullet space, with their content as documentation, and lets tasks read and edit them
+category: knowledge
 icon: silverbullet
 marmot_version: ">=0.16.0"
 permissions:
   network:
-    # Whatever host the url setting names, on the port in it or 443. Add a rule for every host the
-    # plugin connects to; a fixed host is written as "- host: api.example.com" with "port: 443".
+    # The SilverBullet server the url setting names, on the port in it or 443.
     - from_config: url
       default_port: 443
+  # documentation: each page's Markdown is attached to its asset.
+  # tools: read_page, write_page, append_to_page and edit_page.
+  capabilities: [documentation, tools]
