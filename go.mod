@@ -4,7 +4,7 @@ go 1.26.5
 
 require (
 	github.com/marmotdata/plugin-sdk v0.1.0
-	go.yaml.in/yaml/v3 v3.0.5
+	go.yaml.in/yaml/v3 v3.0.6
 	google.golang.org/grpc v1.82.1
 )
 
