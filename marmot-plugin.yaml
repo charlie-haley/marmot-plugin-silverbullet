@@ -1,0 +1,16 @@
+# What this plugin is and what it may do. Marmot shows this to the administrator who installs it,
+# and the plugin can do nothing it does not declare here. See the plugin manifest reference in the
+# Marmot docs for every key.
+schema_version: 1
+name: example
+display_name: Example
+description: Catalogs the web service at the address you set
+category: other
+icon: example
+marmot_version: ">=0.16.0"
+permissions:
+  network:
+    # Whatever host the url setting names, on the port in it or 443. Add a rule for every host the
+    # plugin connects to; a fixed host is written as "- host: api.example.com" with "port: 443".
+    - from_config: url
+      default_port: 443
