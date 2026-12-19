@@ -1,4 +1,4 @@
-// Command marmot-plugin-example is a Marmot plugin.
+// Command marmot-plugin-silverbullet is a Marmot plugin.
 package main
 
 import (

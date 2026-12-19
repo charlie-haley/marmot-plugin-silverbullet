@@ -2,11 +2,11 @@
 # and the plugin can do nothing it does not declare here. See the plugin manifest reference in the
 # Marmot docs for every key.
 schema_version: 1
-name: example
-display_name: Example
+name: silverbullet
+display_name: Silverbullet
 description: Catalogs the web service at the address you set
 category: other
-icon: example
+icon: silverbullet
 marmot_version: ">=0.16.0"
 permissions:
   network:

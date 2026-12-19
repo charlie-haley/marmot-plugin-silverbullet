@@ -54,7 +54,7 @@ func (s *Source) Discover(ctx context.Context, _ pluginsdk.RawConfig) (*pluginsd
 	u, _ := url.Parse(s.config.URL)
 	name := u.Host
 	description := "Web service at " + s.config.URL
-	mrn := s.config.AssetMRN("Service", "example", u.Host)
+	mrn := s.config.AssetMRN("Service", "silverbullet", u.Host)
 	metadata := map[string]any{"url": s.config.URL}
 	if mediaType, _, err := mime.ParseMediaType(resp.Header.Get("Content-Type")); err == nil {
 		metadata["content_type"] = mediaType
@@ -64,7 +64,7 @@ func (s *Source) Discover(ctx context.Context, _ pluginsdk.RawConfig) (*pluginsd
 			Name:        &name,
 			MRN:         &mrn,
 			Type:        "Service",
-			Providers:   []string{"example"},
+			Providers:   []string{"silverbullet"},
 			Description: &description,
 			Metadata:    metadata,
 		}},

@@ -50,7 +50,7 @@ func TestMetaComesFromTheManifest(t *testing.T) {
 	if err != nil {
 		t.Fatalf("Meta: %v", err)
 	}
-	if meta.ID != "example" || meta.MarmotVersion == "" || meta.Permissions == nil || len(meta.Permissions.Network) != 1 {
+	if meta.ID != "silverbullet" || meta.MarmotVersion == "" || meta.Permissions == nil || len(meta.Permissions.Network) != 1 {
 		t.Errorf("meta = %+v", meta)
 	}
 }

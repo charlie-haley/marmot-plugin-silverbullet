@@ -1,4 +1,4 @@
-module github.com/marmotdata/marmot-plugin-template
+module github.com/charlie-haley/marmot-plugin-silverbullet
 
 go 1.26.5
 
